@@ -1,0 +1,19 @@
+# solana-marketplace-escrow
+
+> Non-custodial Solana escrow where the vault has no usable private key, so a marketplace moderator can release funds but never steal them. TypeScript SDK, Anchor PDA program, atomic Jito settlement, MCP server and x402 API.
+
+## Docs
+
+- [Documentation site](https://nirholas.github.io/solana-marketplace-escrow/)
+- [README](https://github.com/nirholas/solana-marketplace-escrow/blob/HEAD/README.md): install, quickstart, backends, MCP and x402, FAQ
+- [Protocol spec](https://github.com/nirholas/solana-marketplace-escrow/blob/HEAD/specs/protocol.md): the authorization model and wire formats
+- [Security model](https://github.com/nirholas/solana-marketplace-escrow/blob/HEAD/docs/security-model.md)
+- [Atomic swaps](https://github.com/nirholas/solana-marketplace-escrow/blob/HEAD/docs/atomic-swap.md) and [Jito bundles](https://github.com/nirholas/solana-marketplace-escrow/blob/HEAD/docs/jito.md)
+- [Full text for LLMs](https://github.com/nirholas/solana-marketplace-escrow/blob/HEAD/llms-full.txt)
+
+## Project
+
+- [Source](https://github.com/nirholas/solana-marketplace-escrow)
+- [npm: keyless-escrow](https://www.npmjs.com/package/keyless-escrow)
+- [npm: keyless-escrow-mcp](https://www.npmjs.com/package/keyless-escrow-mcp)
+- [npm: keyless-escrow-x402](https://www.npmjs.com/package/keyless-escrow-x402)

@@ -1,6 +1,6 @@
 # solana-marketplace-escrow examples
 
-Non-custodial Solana escrow SDK — a keyless vault where moderators can release funds but never steal them. Anchor PDA program, durable-nonce pre-signing, atomic Jito settlement. SDK + MCP + x402.
+Non-custodial Solana escrow where the vault has no usable private key, so a marketplace moderator can release funds but never steal them. TypeScript SDK, Anchor PDA program, atomic Jito settlement, MCP server and x402 API.
 
 ## Example 1
 

@@ -3,7 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Non-custodial Solana escrow SDK — a keyless vault where moderators can release funds but never steal them. Anchor PDA program, durable-nonce pre-signing, atomic Jito settlement. SDK + MCP + x402.",
+  "description": "Non-custodial Solana escrow where the vault has no usable private key, so a marketplace moderator can release funds but never steal them. TypeScript SDK, Anchor PDA program, atomic Jito settlement, MCP server and x402 API.",
+  "homepage": "https://nirholas.github.io/solana-marketplace-escrow/",
+  "repository": { "type": "git", "url": "git+https://github.com/nirholas/solana-marketplace-escrow.git" },
+  "bugs": { "url": "https://github.com/nirholas/solana-marketplace-escrow/issues" },
+  "keywords": ["solana", "escrow", "non-custodial", "marketplace", "arbiter", "atomic-swap", "jito", "durable-nonce", "anchor", "mcp", "x402", "spl-token"],
   "workspaces": [
     "packages/*",
     "apps/*",

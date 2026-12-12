@@ -34,7 +34,7 @@ jobs:
       - name: Build program (SBF bytecode)
         working-directory: program
         run: cargo-build-sbf
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: keyless_escrow.so
           path: program/target/deploy/keyless_escrow.so

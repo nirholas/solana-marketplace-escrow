@@ -25,7 +25,7 @@
     "non-custodial"
   ],
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.31.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@solana/web3.js": "^3.2.1",
     "bs58": "^6.0.0",
     "keyless-escrow": "*",
@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "license": "MIT",
   "author": "nirholas",
